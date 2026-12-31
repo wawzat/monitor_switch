@@ -8,6 +8,6 @@ REM SSH key path (dynamic)
 set sshKey=%USERPROFILE%\.ssh\id_rsa_windows
 
 REM Trigger remote script inside desktop session
-ssh -i "%sshKey%" %sshUserHost% %psexecPath% -i 1 powershell.exe -ExecutionPolicy Bypass -File %remoteScript%
+"C:\Program Files\OpenSSH\ssh.exe" -i "%sshKey%" %sshUserHost% %psexecPath% -i 1 powershell.exe -ExecutionPolicy Bypass -File %remoteScript%
 
 endlocal
